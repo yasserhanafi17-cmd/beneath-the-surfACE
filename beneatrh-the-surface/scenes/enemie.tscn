@@ -1,0 +1,65 @@
+[gd_scene load_steps=10 format=3 uid="uid://cux3kk6itdt0l"]
+
+[ext_resource type="Script" uid="uid://yavvckee51a" path="res://scripts/enemie.gd" id="1_vkxs4"]
+[ext_resource type="Texture2D" uid="uid://cx53b0lqawxs4" path="res://assets/devildie.png" id="2_jsgvc"]
+[ext_resource type="Texture2D" uid="uid://5n30o7yjiqra" path="res://assets/devilrun.png" id="2_ppgfr"]
+[ext_resource type="AudioStream" uid="uid://hdwe46834s73" path="res://sfx/kill.mp3" id="3_ppgfr"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jsgvc"]
+atlas = ExtResource("2_ppgfr")
+region = Rect2(0, 0, 171, 163)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_id5ad"]
+atlas = ExtResource("2_ppgfr")
+region = Rect2(171, 0, 171, 163)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4n61v"]
+atlas = ExtResource("2_ppgfr")
+region = Rect2(342, 0, 171, 163)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_eeimm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_jsgvc")
+}],
+"loop": true,
+"name": &"die",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jsgvc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_id5ad")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4n61v")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qv21c"]
+size = Vector2(26.15173, 17.627182)
+
+[node name="enemie" type="Area2D" groups=["enemy"]]
+scale = Vector2(1.8354428, 2.8573165)
+script = ExtResource("1_vkxs4")
+metadata/_edit_horizontal_guides_ = [88.0]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(-8.172415, -3.1498084)
+scale = Vector2(0.1743935, 0.10889504)
+sprite_frames = SubResource("SpriteFrames_eeimm")
+animation = &"die"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-8.717243, -2.799831)
+scale = Vector2(0.6696619, -0.7074569)
+shape = SubResource("RectangleShape2D_qv21c")
+
+[node name="kill" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_ppgfr")

@@ -1,0 +1,303 @@
+[gd_scene load_steps=17 format=3 uid="uid://b561bbrfqek7y"]
+
+[ext_resource type="PackedScene" uid="uid://cg0kfpfyjk6wy" path="res://scenes/angel.tscn" id="1_yxjv1"]
+[ext_resource type="Texture2D" uid="uid://bc6cvll530a2i" path="res://assets/= S.png" id="2_8yxcp"]
+[ext_resource type="Texture2D" uid="uid://vhkqif5fm88m" path="res://assets/Sans titre.png" id="3_ldvkq"]
+[ext_resource type="Texture2D" uid="uid://b715oa0ma81pk" path="res://assets/Sans titre 2.png" id="4_3jqp1"]
+[ext_resource type="Texture2D" uid="uid://bif7lb0i20g0e" path="res://assets/Sans titre4.png" id="5_wxq22"]
+[ext_resource type="Texture2D" uid="uid://beaxej0x6l1ko" path="res://assets/Sans titre7.png" id="6_86tbu"]
+[ext_resource type="Texture2D" uid="uid://bphnt7cspwrns" path="res://assets/Sans titre6.png" id="7_y266n"]
+[ext_resource type="Texture2D" uid="uid://cjcm05yus44mm" path="res://assets/Sans titre2.png" id="8_datw2"]
+[ext_resource type="Texture2D" uid="uid://bi0p7ncsehptg" path="res://assets/Sans titre1=eZ.png" id="9_rhyen"]
+[ext_resource type="Texture2D" uid="uid://eb4423rqwafe" path="res://assets/- Sans titre.png" id="10_ybwc6"]
+[ext_resource type="Texture2D" uid="uid://dxlub7nqp4phu" path="res://assets/Sans titre 5.png" id="11_iyd8c"]
+[ext_resource type="PackedScene" uid="uid://bsnrb2pwdihy6" path="res://scenes/platform.tscn" id="12_nn67r"]
+[ext_resource type="PackedScene" uid="uid://ds6s8ocvt1ej1" path="res://scenes/1.tscn" id="13_gk86t"]
+[ext_resource type="PackedScene" uid="uid://c1x1ksygulpdd" path="res://scenes/2.tscn" id="14_py87s"]
+[ext_resource type="PackedScene" uid="uid://cux3kk6itdt0l" path="res://scenes/enemie.tscn" id="15_ldvkq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_q5jl0"]
+size = Vector2(17, 11.595755)
+
+[node name="Node2D" type="Node2D"]
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="."]
+position = Vector2(-383, -517.00006)
+rotation = 1.5702609
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3"]
+position = Vector2(-47.115173, 432.971)
+scale = Vector2(2175.808, -39.668304)
+shape = SubResource("RectangleShape2D_q5jl0")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D3"]
+position = Vector2(13.642616, -1199.9929)
+scale = Vector2(2175.808, -39.668304)
+shape = SubResource("RectangleShape2D_q5jl0")
+
+[node name="=S" type="Sprite2D" parent="."]
+position = Vector2(-23, 16866)
+texture = ExtResource("2_8yxcp")
+
+[node name="SansTitre" type="Sprite2D" parent="."]
+position = Vector2(-24, 14688)
+texture = ExtResource("3_ldvkq")
+
+[node name="SansTitre2" type="Sprite2D" parent="."]
+position = Vector2(-40, 12504)
+texture = ExtResource("4_3jqp1")
+
+[node name="SansTitre4" type="Sprite2D" parent="."]
+position = Vector2(-24, 10336)
+texture = ExtResource("5_wxq22")
+
+[node name="SansTitre7" type="Sprite2D" parent="."]
+position = Vector2(-24, 8248)
+texture = ExtResource("6_86tbu")
+
+[node name="SansTitre6" type="Sprite2D" parent="."]
+position = Vector2(-16, 6072)
+texture = ExtResource("7_y266n")
+
+[node name="SansTitre3" type="Sprite2D" parent="."]
+position = Vector2(-40, 3960)
+texture = ExtResource("8_datw2")
+
+[node name="SansTitre1=eZ" type="Sprite2D" parent="."]
+position = Vector2(-24, 1776)
+texture = ExtResource("9_rhyen")
+
+[node name="SansTitre5" type="Sprite2D" parent="."]
+position = Vector2(-16, -376)
+texture = ExtResource("10_ybwc6")
+
+[node name="SansTitre8" type="Sprite2D" parent="."]
+position = Vector2(0, -2512)
+texture = ExtResource("11_iyd8c")
+
+[node name="StaticBody2D" parent="." instance=ExtResource("12_nn67r")]
+position = Vector2(80, 18104.002)
+scale = Vector2(21.880772, 13.332687)
+
+[node name="StaticBody2D2" parent="." instance=ExtResource("12_nn67r")]
+position = Vector2(352, 15568)
+scale = Vector2(4.5841203, 4.3467164)
+
+[node name="StaticBody2D4" parent="." instance=ExtResource("12_nn67r")]
+position = Vector2(-463.99997, 16064)
+scale = Vector2(4.5841203, 4.3467164)
+
+[node name="StaticBody2D5" parent="." instance=ExtResource("12_nn67r")]
+position = Vector2(-480, 17608)
+scale = Vector2(4.5841203, 4.3467164)
+
+[node name="StaticBody2D6" parent="." instance=ExtResource("12_nn67r")]
+position = Vector2(-151.99997, 16904)
+scale = Vector2(4.5841203, 4.3467164)
+
+[node name="StaticBody2D7" parent="." instance=ExtResource("12_nn67r")]
+position = Vector2(392, 16552)
+scale = Vector2(4.5841203, 4.3467164)
+
+[node name="StaticBody2D8" parent="." instance=ExtResource("12_nn67r")]
+position = Vector2(360, 13456)
+scale = Vector2(4.5841203, 4.3467164)
+
+[node name="StaticBody2D9" parent="." instance=ExtResource("12_nn67r")]
+position = Vector2(-455.99997, 13952)
+scale = Vector2(4.5841203, 4.3467164)
+
+[node name="StaticBody2D10" parent="." instance=ExtResource("12_nn67r")]
+position = Vector2(-472, 15496)
+scale = Vector2(4.5841203, 4.3467164)
+
+[node name="StaticBody2D11" parent="." instance=ExtResource("12_nn67r")]
+position = Vector2(-143.99997, 14792)
+scale = Vector2(4.5841203, 4.3467164)
+
+[node name="StaticBody2D12" parent="." instance=ExtResource("12_nn67r")]
+position = Vector2(400, 14440)
+scale = Vector2(4.5841203, 4.3467164)
+
+[node name="StaticBody2D13" parent="." instance=ExtResource("12_nn67r")]
+position = Vector2(312, 11440)
+scale = Vector2(4.5841203, 4.3467164)
+
+[node name="StaticBody2D14" parent="." instance=ExtResource("12_nn67r")]
+position = Vector2(-503.99997, 11936)
+scale = Vector2(4.5841203, 4.3467164)
+
+[node name="StaticBody2D15" parent="." instance=ExtResource("12_nn67r")]
+position = Vector2(-520, 13480)
+scale = Vector2(4.5841203, 4.3467164)
+
+[node name="StaticBody2D16" parent="." instance=ExtResource("12_nn67r")]
+position = Vector2(-191.99997, 12776)
+scale = Vector2(4.5841203, 4.3467164)
+
+[node name="StaticBody2D17" parent="." instance=ExtResource("12_nn67r")]
+position = Vector2(352, 12424)
+scale = Vector2(4.5841203, 4.3467164)
+
+[node name="StaticBody2D18" parent="." instance=ExtResource("13_gk86t")]
+position = Vector2(-504, 11072.001)
+scale = Vector2(6.217084, 4.883547)
+
+[node name="StaticBody2D19" parent="." instance=ExtResource("13_gk86t")]
+position = Vector2(416, 10600)
+scale = Vector2(6.217084, 4.883547)
+
+[node name="StaticBody2D20" parent="." instance=ExtResource("13_gk86t")]
+position = Vector2(-312, 10136.001)
+scale = Vector2(6.217084, 4.883547)
+
+[node name="StaticBody2D21" parent="." instance=ExtResource("13_gk86t")]
+position = Vector2(331, 9688.001)
+scale = Vector2(6.217084, 4.883547)
+
+[node name="StaticBody2D22" parent="." instance=ExtResource("13_gk86t")]
+position = Vector2(-376, 9024)
+scale = Vector2(6.217084, 4.883547)
+
+[node name="StaticBody2D23" parent="." instance=ExtResource("13_gk86t")]
+position = Vector2(320, 8440)
+scale = Vector2(6.217084, 4.883547)
+
+[node name="StaticBody2D24" parent="." instance=ExtResource("13_gk86t")]
+position = Vector2(-496, 8072.001)
+scale = Vector2(6.217084, 4.883547)
+
+[node name="StaticBody2D25" parent="." instance=ExtResource("13_gk86t")]
+position = Vector2(424, 7600)
+scale = Vector2(6.217084, 4.883547)
+
+[node name="StaticBody2D26" parent="." instance=ExtResource("13_gk86t")]
+position = Vector2(-304, 7136.001)
+scale = Vector2(6.217084, 4.883547)
+
+[node name="StaticBody2D27" parent="." instance=ExtResource("13_gk86t")]
+position = Vector2(339, 6688.001)
+scale = Vector2(6.217084, 4.883547)
+
+[node name="StaticBody2D28" parent="." instance=ExtResource("13_gk86t")]
+position = Vector2(-368, 6024)
+scale = Vector2(6.217084, 4.883547)
+
+[node name="StaticBody2D29" parent="." instance=ExtResource("13_gk86t")]
+position = Vector2(328, 5440)
+scale = Vector2(6.217084, 4.883547)
+
+[node name="StaticBody2D30" parent="." instance=ExtResource("14_py87s")]
+position = Vector2(216, 4784)
+scale = Vector2(3.4959226, 6.4500475)
+
+[node name="StaticBody2D31" parent="." instance=ExtResource("14_py87s")]
+position = Vector2(-440, 4384.0005)
+scale = Vector2(3.4959226, 6.4500475)
+
+[node name="StaticBody2D32" parent="." instance=ExtResource("14_py87s")]
+position = Vector2(296, 4136.0005)
+scale = Vector2(3.4959226, 6.4500475)
+
+[node name="StaticBody2D33" parent="." instance=ExtResource("14_py87s")]
+position = Vector2(-368, 3592.0005)
+scale = Vector2(3.4959226, 6.4500475)
+
+[node name="StaticBody2D34" parent="." instance=ExtResource("14_py87s")]
+position = Vector2(264, 3128)
+scale = Vector2(3.4959226, 6.4500475)
+
+[node name="StaticBody2D35" parent="." instance=ExtResource("14_py87s")]
+position = Vector2(265, 2552)
+scale = Vector2(3.4959226, 6.4500475)
+
+[node name="StaticBody2D36" parent="." instance=ExtResource("14_py87s")]
+position = Vector2(-391, 2152.0005)
+scale = Vector2(3.4959226, 6.4500475)
+
+[node name="StaticBody2D37" parent="." instance=ExtResource("14_py87s")]
+position = Vector2(345, 1904.0005)
+scale = Vector2(3.4959226, 6.4500475)
+
+[node name="StaticBody2D38" parent="." instance=ExtResource("14_py87s")]
+position = Vector2(-319, 1360.0005)
+scale = Vector2(3.4959226, 6.4500475)
+
+[node name="StaticBody2D39" parent="." instance=ExtResource("14_py87s")]
+position = Vector2(313, 896)
+scale = Vector2(3.4959226, 6.4500475)
+
+[node name="StaticBody2D40" parent="." instance=ExtResource("14_py87s")]
+position = Vector2(184, 496)
+scale = Vector2(3.4959226, 6.4500475)
+
+[node name="StaticBody2D41" parent="." instance=ExtResource("14_py87s")]
+position = Vector2(-472, 96.00049)
+scale = Vector2(3.4959226, 6.4500475)
+
+[node name="StaticBody2D42" parent="." instance=ExtResource("14_py87s")]
+position = Vector2(264, -151.99951)
+scale = Vector2(3.4959226, 6.4500475)
+
+[node name="StaticBody2D43" parent="." instance=ExtResource("14_py87s")]
+position = Vector2(-400, -695.9995)
+scale = Vector2(3.4959226, 6.4500475)
+
+[node name="StaticBody2D44" parent="." instance=ExtResource("14_py87s")]
+position = Vector2(232, -1160)
+scale = Vector2(3.4959226, 6.4500475)
+
+[node name="StaticBody2D45" parent="." instance=ExtResource("14_py87s")]
+position = Vector2(-344, -1616)
+scale = Vector2(3.4959226, 6.4500475)
+
+[node name="StaticBody2D46" parent="." instance=ExtResource("14_py87s")]
+position = Vector2(368, -2024)
+scale = Vector2(3.4959226, 6.4500475)
+
+[node name="enemie" parent="." instance=ExtResource("15_ldvkq")]
+position = Vector2(-208, 16824)
+scale = Vector2(3.916964, 6.7672453)
+
+[node name="enemie2" parent="." instance=ExtResource("15_ldvkq")]
+position = Vector2(310.99994, 15504)
+scale = Vector2(3.916964, 6.7672453)
+
+[node name="enemie3" parent="." instance=ExtResource("15_ldvkq")]
+position = Vector2(-501, 13840)
+scale = Vector2(3.916964, 6.7672453)
+
+[node name="enemie4" parent="." instance=ExtResource("15_ldvkq")]
+position = Vector2(338.99994, 12304)
+scale = Vector2(3.916964, 6.7672453)
+
+[node name="enemie5" parent="." instance=ExtResource("15_ldvkq")]
+position = Vector2(-553, 10952)
+scale = Vector2(3.916964, 6.7672453)
+
+[node name="enemie6" parent="." instance=ExtResource("15_ldvkq")]
+position = Vector2(271.99994, 8304)
+scale = Vector2(3.916964, 6.7672453)
+
+[node name="enemie7" parent="." instance=ExtResource("15_ldvkq")]
+position = Vector2(-407.99994, 5920)
+scale = Vector2(3.916964, 6.7672453)
+
+[node name="enemie8" parent="." instance=ExtResource("15_ldvkq")]
+position = Vector2(287.99988, 3959.9995)
+scale = Vector2(3.916964, 6.7672453)
+
+[node name="enemie9" parent="." instance=ExtResource("15_ldvkq")]
+position = Vector2(-390.99994, 1888)
+scale = Vector2(3.916964, 6.7672453)
+
+[node name="enemie10" parent="." instance=ExtResource("15_ldvkq")]
+position = Vector2(304.99994, 791.9999)
+scale = Vector2(3.916964, 6.7672453)
+
+[node name="enemie11" parent="." instance=ExtResource("15_ldvkq")]
+position = Vector2(-415.99988, -872)
+scale = Vector2(3.916964, 6.7672453)
+
+[node name="CharacterBody2D" parent="." instance=ExtResource("1_yxjv1")]
+position = Vector2(24, 17832)

@@ -1,0 +1,23 @@
+[gd_scene load_steps=5 format=3 uid="uid://bwpcgps7kxcos"]
+
+[ext_resource type="Script" uid="uid://cfgwapk1hsoy3" path="res://scripts/fireball.gd" id="1_1gl40"]
+[ext_resource type="Texture2D" uid="uid://bjortxqiprguq" path="res://assets/fireball.png" id="1_3s14c"]
+[ext_resource type="AudioStream" uid="uid://suy15gvk0xs4" path="res://sfx/fireball.mp3" id="3_cb14k"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1gl40"]
+radius = 13.453624
+
+[node name="Area2D" type="Area2D"]
+script = ExtResource("1_1gl40")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-7, -4.7683716e-07)
+rotation = -1.5938268
+scale = Vector2(0.12177122, 0.12251656)
+texture = ExtResource("1_3s14c")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_1gl40")
+
+[node name="fire" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_cb14k")

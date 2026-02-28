@@ -1,0 +1,60 @@
+[gd_scene load_steps=9 format=3 uid="uid://cg0kfpfyjk6wy"]
+
+[ext_resource type="Texture2D" uid="uid://b2miyd0ayc5uu" path="res://icon.svg" id="1_3vyb7"]
+[ext_resource type="Script" uid="uid://76v7jbuk3utd" path="res://scripts/player.gd" id="1_g2els"]
+[ext_resource type="Script" uid="uid://dblf6vftmwx8f" path="res://scripts/camera.gd" id="3_6gyu6"]
+[ext_resource type="Script" uid="uid://d03n8kaigk0hg" path="res://scripts/canvas_layer.gd" id="4_whldq"]
+[ext_resource type="AudioStream" uid="uid://qts5h5maco3a" path="res://sfx/jump.mp3" id="5_deem3"]
+[ext_resource type="AudioStream" uid="uid://8trun63bsc11" path="res://sfx/dammage.mp3" id="6_y5l0u"]
+[ext_resource type="AudioStream" uid="uid://dn5is8wwbaon7" path="res://sfx/death.mp3" id="7_5lhwv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g2els"]
+size = Vector2(126, 127)
+
+[node name="CharacterBody2D" type="CharacterBody2D" groups=["player"]]
+script = ExtResource("1_g2els")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(1, 1.5)
+shape = SubResource("RectangleShape2D_g2els")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_3vyb7")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(-7.000001, -176)
+scale = Vector2(25.12533, 115.98338)
+script = ExtResource("3_6gyu6")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+script = ExtResource("4_whldq")
+
+[node name="Hearts" type="HBoxContainer" parent="CanvasLayer"]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Hearts"]
+layout_mode = 2
+
+[node name="TextureRect2" type="TextureRect" parent="CanvasLayer/Hearts"]
+layout_mode = 2
+
+[node name="TextureRect3" type="TextureRect" parent="CanvasLayer/Hearts"]
+layout_mode = 2
+
+[node name="CooldownBar" type="ProgressBar" parent="CanvasLayer"]
+offset_left = 266.0
+offset_top = -636.0
+offset_right = 270.0
+offset_bottom = -609.0
+max_value = 1.5
+
+[node name="jump" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("5_deem3")
+volume_db = -2.287
+
+[node name="damage" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("6_y5l0u")
+
+[node name="death" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("7_5lhwv")
